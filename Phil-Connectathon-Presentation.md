@@ -70,7 +70,5 @@ In addition to basic guidance in FHIR specification for `$process-message`:
     - 4% had PV2-3 (admit reason) codes
     - ~50% had PV2-3 (admit reason) free text
 
-  Options if data is not available
-
-  1. is to drop US Core profile and make own DaVinci Notification Profile
-  1. use the appropriate “unknown” concept code from the value set if available
+  Preferred options if data is not available is to use the appropriate “unknown” concept code from the value set SNOMED
+    - alternative is to create a new profile for Da Vinci Notifications
