@@ -26,8 +26,7 @@
 ---
 
 *Audacious Inquiry ADT to FHIR Notification Transform*
-![Cigna Server UI](![Cigna Server UI](https://github.com/HL7/davinci-alerts/blob/master/phi_connectathon/Cigna_server_ui.png)
-)
+![Audacious Inquiry ADT to FHIR Notification Transform](https://github.com/HL7/davinci-alerts/blob/master/phi_connectathon/ADT_FHIR.png)
 
 ---
 
