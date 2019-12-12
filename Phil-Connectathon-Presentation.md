@@ -39,9 +39,9 @@ Client Issues:
 
 #### Sync v Async Messaging
 
-- Established that for notifications (vs for example requests) will be *synchronous* messaging.
-- If there is a need to batch a large number of messages (1000's) the bulk data guidance should be used.
-- However,batching smaller number of messages can use transaction bundles synchronously.
+- Established that for notifications (vs for example requests) will be *synchronous* messaging with no response message ( just an http +/- OperationOutcome ).
+- Asynchronous case may arrive, if there is a need to batch a large number of messages (1000's). In that case, the bulk data guidance should be used.
+   - However, for batching smaller number of messages can use transaction bundles synchronously.
 
 #### Error paths:
 
@@ -49,7 +49,8 @@ Guide only covers the "happy path".  Errors are covered in the `$process-message
 
 In addition to basic guidance in FHIR specification for `$process-message`:
 
-- `200`,`202`,`204`+/- OperationOutcome all ok for successful transactions - what does widely use Java client want?
+- `200`,`202`,`204`+/- OperationOutcome all ok for successful transactions
+   - *Issue : what does widely use Java client want?*
 - `401`,`404`+/- OperationOutcome no point in retry
 - `429` +/- OperationOutcome  retry but slow down traffic
 - `500+` +/- OperationOutcome - server issues  may retry a few times
