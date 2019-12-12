@@ -31,8 +31,9 @@
 ---
 
 Client Issues: 
-- Issue with Cigna server no metadata endpoint so some clients like Logica will not connect.
+- Issue with Cigna server no metadata endpoint so some clients like Logica or hapi Java Client will not connect out of box.
 - Issue with Java Client expectation for http response for message without response message (see below)
+  - discussion with Java client authors about this behavior
 
 ## Accomplishments:
 
