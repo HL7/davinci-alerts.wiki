@@ -19,7 +19,7 @@
 **Message Successfully Sent to all Servers**
 
 *Cigna Server UI*
-
+![Cigna Server UI](https://github.com/HL7/davinci-alerts/blob/master/phi_connectathon/Cigna_server_ui.png)
 
 Client Issues: 
 - Issue with Cigna server no metadata endpoint so some clients like Logica will not connect.
