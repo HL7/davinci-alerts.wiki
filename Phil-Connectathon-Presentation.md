@@ -18,7 +18,10 @@
 
 ## TestScripts:
 
-1. Aegis
+1. Aegis (Richard Ettema): <...link to ts resources>
+
+---
+
 **Message Successfully Sent to all Servers**
 
 ---
