@@ -17,12 +17,18 @@
 3. Eric Haas: Flask app facade using Synthea generated data from FHIR reference Servers - pending
 
 **Message Successfully Sent to all Servers**
+
+---
+
 *Logica Reference Client UI*
 ![Logica Reference Client UI](https://github.com/HL7/davinci-alerts/blob/master/phi_connectathon/logica-sender-ui.png)
 
+---
 
 *Cigna Server UI*
 ![Cigna Server UI](https://github.com/HL7/davinci-alerts/blob/master/phi_connectathon/Cigna_server_ui.png)
+
+---
 
 Client Issues: 
 - Issue with Cigna server no metadata endpoint so some clients like Logica will not connect.
