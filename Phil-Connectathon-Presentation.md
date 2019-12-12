@@ -18,9 +18,9 @@
 
 **Message Successfully Sent to all Servers**
 
-Issue with Cigna server no metadata endpoint so some clients like Logica will not connect.
-Issue with java client expectation for http response for message without response message (see below)
-
+Client Issues: 
+- Issue with Cigna server no metadata endpoint so some clients like Logica will not connect.
+- Issue with Java Client expectation for http response for message without response message (see below)
 
 ## Accomplishments:
 
