@@ -18,7 +18,7 @@
 
 **Message Successfully Sent to all Servers**
 *Logica Reference Client UI*
-![Logica Reference Client UI](https://github.com/HL7/davinci-alerts/blob/master/phi_connectathon/logica-sender-ui.png
+![Logica Reference Client UI](https://github.com/HL7/davinci-alerts/blob/master/phi_connectathon/logica-sender-ui.png)
 
 
 *Cigna Server UI*
